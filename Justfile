@@ -34,4 +34,4 @@ pack: schemas
 		.
 
 clean:
-	rm -f schemas/gschemas.compiled *.shell-extension.zip
+	rm -f schemas/gschemas.compiled schemas/gschemas.compiled.* *.shell-extension.zip
