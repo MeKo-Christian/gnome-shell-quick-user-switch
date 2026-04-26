@@ -19,7 +19,7 @@ freedesktop `org.freedesktop.DisplayManager` D-Bus interface.
 
 ## Install (from source)
 
-    make install
+    just install
     gnome-extensions enable quick-user-switch@cwbudde.github.io
 
 On Wayland you must log out and back in for a freshly installed extension to
@@ -27,7 +27,7 @@ load. On X11, `Alt+F2` → `r` reloads the shell in place.
 
 ## Pack a release zip
 
-    make pack
+    just pack
 
 Produces `quick-user-switch@cwbudde.github.io.shell-extension.zip` suitable for
 upload to <https://extensions.gnome.org>.
@@ -44,6 +44,7 @@ upload to <https://extensions.gnome.org>.
 | `extension.js` | Top-bar indicator, menu population, switching logic |
 | `prefs.js` | Settings UI (Adw.PreferencesPage) |
 | `metadata.json` | Extension manifest |
+| `Justfile` | Development, install, and release tasks |
 | `schemas/*.xml` | GSettings schema |
 | `stylesheet.css` | Menu styling |
 

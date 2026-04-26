@@ -1,4 +1,15 @@
+# GNOME extension build artifacts
 schemas/gschemas.compiled
+*.shell-extension.zip
 *.zip
+
+# Editor and OS noise
 *.swp
+*.swo
+*~
 .DS_Store
+Thumbs.db
+
+# Local tooling
+.codex
+.cache/
