@@ -1,0 +1,11 @@
+.qus-state-dot {
+    min-width: 1.2em;
+    margin-right: 0.5em;
+    font-weight: bold;
+}
+
+.qus-meta {
+    margin-left: 1em;
+    opacity: 0.6;
+    font-size: 0.85em;
+}

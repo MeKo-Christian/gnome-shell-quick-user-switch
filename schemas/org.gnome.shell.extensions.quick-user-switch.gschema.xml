@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.quick-user-switch"
+          path="/org/gnome/shell/extensions/quick-user-switch/">
+    <key name="show-inactive" type="b">
+      <default>true</default>
+      <summary>Show inactive logged-in users</summary>
+      <description>
+        If true, the menu lists every logged-in user on this seat regardless of
+        session state. If false, only users with an "active" or "online" session
+        are shown.
+      </description>
+    </key>
+  </schema>
+</schemalist>
