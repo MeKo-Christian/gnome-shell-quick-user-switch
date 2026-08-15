@@ -2,8 +2,8 @@
   "uuid": "quick-user-switch@cwbudde.github.io",
   "name": "Quick User Switch",
   "description": "Top-bar menu listing logged-in users on this seat with one-click switching. Display-manager agnostic (works with GDM, SDDM, LightDM).",
-  "shell-version": ["45", "46", "47"],
+  "shell-version": ["45", "46", "47", "48", "49", "50"],
   "url": "https://github.com/CWBudde/gnome-shell-quick-user-switch",
   "settings-schema": "org.gnome.shell.extensions.quick-user-switch",
-  "version-name": "0.1.0"
+  "version-name": "0.2.0"
 }
